@@ -9,7 +9,7 @@
 
 ## Songwriting backlog
 
-- Only songs **001–007** exist so far against a target of ~72; movements 4–9 are largely unwritten.
+- Songs **001–013** exist (Movements 1 and 2 complete at draft or better) against a target of ~72; **Movements 3–9 unwritten**.
   Each new song needs the full seven-section defense before its lyric.
 
 ## Known inconsistency to clean up
