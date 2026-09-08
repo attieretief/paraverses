@@ -50,6 +50,12 @@ One decision per bullet: **Decision — why.**
 - **Defense prose is terse, declarative, no devotional softening — because** it matches the
   Reformed idiom and Attie's tone preference.
 
+- **Every lyric line is end-stopped (Attie's review of 008, 2026-09-08) — because** a line is a breath: a
+  sentence cut across the line-break cannot be sung as a unit by a room without a leader. No line ends on a
+  preposition, conjunction, article, or a verb whose object is on the next line; no mid-line semicolon or
+  em-dash as a splice to make the count. A sentence may run across a couplet only at a natural clause
+  boundary (the Psalter's habit), sparingly. Applied to all of Movement 2; noted under Metre in each Notes.
+
 ## Production workflow
 
 - **Theology is durable and locked first; melody, exact metre, key, and refrain are held loosely
