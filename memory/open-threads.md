@@ -62,3 +62,34 @@ congregation, so it lands in front of people who have never seen the work before
 the direction out of the *lyric* heading (or strip annotations in the render step), then re-render.
 Worth checking whether the other completed songs' renders carry the same leak before the next outing.
 _(Related: `claude-home/memory/rcbe-song-canon.md` — Paraverses introduction policy.)_
+
+## Movement 2 — where it stands (2026-12-09, branch `claude/eloquent-borg-476ff8`)
+
+Songs 008–013 written and revised to `draft-lyric`; five commits, **unmerged on purpose** — main
+auto-deploys the public site and Attie reviews first. Review with `make dev` from the worktree.
+
+**Standards this movement established** (apply to Movements 3–9):
+- **Every lyric line end-stopped** — a line is a breath; see `memory/decisions.md`.
+- **One confessional or awe line per stanza.** Narration that only reports reads as "rhyming
+  facts"; the stanza must turn, not just inform.
+- **Address, not third person,** except where the text is creedal — 011 (Colossians 1) is the
+  deliberate exception, and mixing the two footings inside one song was rejected outright.
+- **Scansion is checked, not assumed.** No weak word (preposition, conjunction, relative) on an
+  ictus; count and scan every line before claiming the metre.
+
+**Still open:**
+- **009 S5L2 collision.** 008 sings *the fish, the birds that fly*; 009 sings *the fish, the birds
+  that wing* — same four words, same slot, adjacent songs. Proposed fix, awaiting Attie's word:
+  009 becomes `All flocks and herds, all beasts and fish, / the birds upon the wing,`.
+- **Metre distribution.** 008's rewrite moved it LM → CM, so three of six are now CM and
+  Paraverse 1's LM shape is unused in the movement.
+- **Two contrafactum breaks, to resolve when melodies are set:** 011's hook-line is six notes
+  against Paraverse 6's five; 013's chorus is 8.6.8.6 against Paraverse 7's 10.6.8.6 and needs
+  its own melody.
+- **013 V3L4** (*and strength for man's long day*) scans only by demoting *long* — worth a listen.
+- **Generation for 008 unresolved.** The corridor is narrow both ways: push away from hymn and it
+  lands in lo-fi hip hop, push away from that and it returns to traditional hymn. Rule found:
+  **modernity comes from the writing, never the gear** — name harmonic devices (no perfect
+  cadences, pedal under changing chords, movement by thirds) and keep the palette acoustic. Full
+  run log in `prompts/008-*.md` (local-only), including the tool silently replacing artist names
+  and reading "add nines" as a rapper.
