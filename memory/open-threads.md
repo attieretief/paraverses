@@ -96,3 +96,23 @@ auto-deploys the public site and Attie reviews first. Review with `make dev` fro
   cadences, pedal under changing chords, movement by thirds) and keep the palette acoustic. Full
   run log in `prompts/008-*.md` (local-only), including the tool silently replacing artist names
   and reading "add nines" as a rapper.
+
+## Congregational settings — now a public commitment (2026-12-09)
+
+A reader who worked through the site raised the question the canon has been deferring: the
+theology and the melodies read well, **but is the published form singable by a congregation in a
+service, or will the form be adapted?** Attie answered publicly that congregational versions are
+in progress and will be published when ready. That makes it a commitment to a reader, not an
+internal intention.
+
+This is the same gap named from outside for the second time (after the RCBE outing on 16 Aug).
+The framework's premise is congregation-led melody singable without a band, and the recordings
+were always meant to be artistic renderings with **singability living in the lead sheet** — but
+almost no lead sheets exist, so the public site currently offers the art-version only. That is
+exactly what the reader heard.
+
+**What it needs:** a congregational setting per song — modest range, stepwise motion, strong
+regular metre — as an ABC block in the song `.md`; the build already renders ABC to notation via
+`abcm2ps`. Start with songs already sung publicly (001 first). The contrafactum design does the
+heavy lifting: one four-square tune per metre carries several texts, so a CM setting and an LM
+setting between them cover most of Movements 1–2.
