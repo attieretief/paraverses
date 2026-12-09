@@ -81,8 +81,11 @@ auto-deploys the public site and Attie reviews first. Review with `make dev` fro
 - **009 S5L2 collision.** 008 sings *the fish, the birds that fly*; 009 sings *the fish, the birds
   that wing* — same four words, same slot, adjacent songs. Proposed fix, awaiting Attie's word:
   009 becomes `All flocks and herds, all beasts and fish, / the birds upon the wing,`.
-- **Metre distribution.** 008's rewrite moved it LM → CM, so three of six are now CM and
-  Paraverse 1's LM shape is unused in the movement.
+- **Paraverse 1's LM shape is reserved for a Movement 3 song** (decided 2026-12-09). 008's
+  rewrite moved it LM → CM, leaving three of Movement 2's six in CM and 001's shape unused.
+  Converting 008 back was costed and rejected: it meant rewriting 14 of Attie's lines, and 001's
+  6.5 refrain cannot hold *we bow before You, **God*** — *God* is the landing word. So the shape
+  waits for Movement 3, where the Psalm 73 commission is already identified.
 - **Two contrafactum breaks, to resolve when melodies are set:** 011's hook-line is six notes
   against Paraverse 6's five; 013's chorus is 8.6.8.6 against Paraverse 7's 10.6.8.6 and needs
   its own melody.
