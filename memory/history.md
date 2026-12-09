@@ -74,4 +74,10 @@ A chronological narrative of what has been worked on in this repo and its domain
 - Video pipeline (`scripts/build_video.py`, `scripts/upload_youtube.py`) added for sing-along
   MP4s and YouTube upload with URLs written back into song front-matter.
 
+## Performances
+
+- **001 *None like You* — choral (SATB) setting performed** on the evening of 6 Dec 2026 at GKBO
+  and the evening of 8 Dec 2026 at VGK. The score lives in `choral-works/none-like-you/`. (The
+  congregation first sang it on 2 Aug 2026.)
+
 _As of mid-2026, songs 001–007 exist in the repo._
