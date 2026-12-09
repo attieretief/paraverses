@@ -74,17 +74,31 @@ A chronological narrative of what has been worked on in this repo and its domain
 - Video pipeline (`scripts/build_video.py`, `scripts/upload_youtube.py`) added for sing-along
   MP4s and YouTube upload with URLs written back into song front-matter.
 
-## Movement 2 written — Paraverses 8–13 (2026-09-08)
+## Movement 2 written — Paraverses 8–13 (2026-09-08, revised 2026-09-09)
 
-- **2026-09-08:** All six Movement 2 songs ("The God Who Made") written to `draft-lyric` in one pass —
-  theology (seven-section defense) first, then lyric, then the annotated table — each on a Movement 1
-  tune-shape so any Movement 1 melody can carry it as a contrafactum: **008 *Let There Be Light***
-  (Gen 1:1–5, 14–19, 2:1–3; LM + 6.5 refrain, as Paraverse 1), **009 *What Is Man*** (Ps 8; strict CM,
-  as Paraverse 2), **010 *The Heavens Declare*** (Ps 19:1–6 + Belgic Art. 2's two books; CM + 4-line
-  hook, as Paraverse 4), **011 *All Things Hold in Him*** (Col 1:15–17; 8.8.5.8.8.5 + 5.5.5.5 chorus, as
-  Paraverse 6), **012 *In Your Image*** (Gen 1:26–31, 2:7–18; LM in 6/8, as Paraverse 5), **013 *Bless the
-  Lord, My Soul*** (Ps 104; short verses + chorus-hook + bridge, as Paraverse 7). Shape 003 deliberately
-  unused. Melody, key and exact metre held provisional per the production rule; music-generation cues
-  written to `prompts/` (local-only). Awaiting Attie's review on the worktree branch before merge.
+- **2026-09-08:** All six Movement 2 songs ("The God Who Made") written to `draft-lyric` in one
+  pass — theology first, then lyric, then the annotated table — each written to a Movement 1
+  tune-shape so a Movement 1 melody could carry it as a contrafactum. Shape 003 deliberately unused.
+- **2026-09-08/09, the awe pass.** The first drafts narrated rather than confessed; Attie's verdict
+  was "rhyming facts, not worship". Three standards came out of fixing it, and they bind Movements
+  3–9: every lyric line **end-stopped**; **one confessional or awe line per stanza**; and the song
+  sung **in address**, except where the text is creedal (011, Colossians 1, is the one exception —
+  mixing the two footings inside a song was rejected outright). Scansion is now checked line by
+  line, with no weak word allowed on an ictus.
+- **2026-09-09:** Attie rewrote **008** himself as ***And There Was Light*** — Common Metre, seven
+  stanzas narrating the whole creation week, the Word named in a refrain after every stanza, and the
+  verdict changed once at the close for Genesis 1:31. It took day six with it, so **012** lost the
+  image and was rebuilt as ***From Your Breath*** around the person formed from dust and breathed
+  into. The probationary command stays in 008, defended as creation doctrine on WCF 7.2.
+- Final shape: **008** *And There Was Light* (CM + refrain) · **009** *What Is Man* (Ps 8, CM) ·
+  **010** *The Heavens Declare* (Ps 19 + Belgic 2, CM + hook) · **011** *All Things Are Held in Him*
+  (Col 1, 8.8.6 + chorus) · **012** *From Your Breath* (LM in 6/8) · **013** *Bless the Lord, My Soul*
+  (Ps 104, verses + chorus + bridge). Melody, key and metre held provisional per the production rule.
 
-_As of 2026-09-08, songs 001–013 exist in the repo (Movement 1 complete; Movement 2 at draft-lyric)._
+## Performances
+
+- **001 *None like You* — choral (SATB) setting performed** on the evening of 6 Dec 2026 at GKBO
+  and the evening of 8 Dec 2026 at VGK. The score lives in `choral-works/none-like-you/`. (The
+  congregation first sang it on 2 Aug 2026.)
+
+_As of 2026-09-09, songs 001–013 exist in the repo (Movement 1 complete; Movement 2 at draft-lyric)._
